@@ -1,0 +1,3 @@
+id,provider,series,status
+DS-001,Kenneth French Data Library,Monthly market excess return and one-month Treasury bill,provider_DOCUMENTATION_checked
+DS-002,FRED / BLS,CPIAUCNS,provider_DOCUMENTATION_checked
