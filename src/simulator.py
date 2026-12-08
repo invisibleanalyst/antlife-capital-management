@@ -1,7 +1,7 @@
 """Monthly long-only portfolio simulation with optional start-of-month trades."""
 
 from dataclasses import dataclass
-from math import fsum, inf, isclose, isfinite, log
+from math import fsum, inf, isclose, isfinite, log, log1p
 import re
 
 CASH = "cash"
@@ -94,7 +94,12 @@ def _rebalance(holdings, target, cost_rate):
 
 
 def _log_growth(final, initial):
-    return -inf if final == 0 else log(final) - log(initial)
+    if final == 0:
+        return -inf
+    change = final - initial
+    if abs(change) <= 0.5 * initial:
+        return log1p(change / initial)
+    return log(final) - log(initial)
 
 
 def simulate(months, portfolio, *, starting_cpi=None):
@@ -135,10 +140,10 @@ def simulate(months, portfolio, *, starting_cpi=None):
         wealth = fsum(holdings.values())
         if not isfinite(wealth):
             raise ValueError(f"Wealth overflow in {month.date}")
-        if wealth >= peak:
+        if wealth >= peak or isclose(wealth, peak, rel_tol=2e-15):
             if underwater:
                 drawdowns.append(Drawdown(peak_month, month.date, index - peak_index))
-            peak, peak_index, peak_month = wealth, index, month.date
+            peak, peak_index, peak_month = max(peak, wealth), index, month.date
             underwater = False
         else:
             underwater = True
@@ -147,7 +152,8 @@ def simulate(months, portfolio, *, starting_cpi=None):
             real = wealth * (starting_cpi / month.cpi)
             if not isfinite(real) or (wealth > 0 and real == 0):
                 raise ValueError(f"Real wealth outside numeric range in {month.date}")
-        points.append(Point(month.date, wealth, real, cost, turnover, 1 - wealth / peak))
+        drawdown = 1 - wealth / peak if underwater else 0.0
+        points.append(Point(month.date, wealth, real, cost, turnover, drawdown))
 
     if underwater:
         drawdowns.append(Drawdown(peak_month, None, len(points) - 1 - peak_index))

@@ -13,3 +13,5 @@ Phase 00 / ACM-000-001 / task 00.04. Built and verified monthly data preparation
 Phase 00 / ACM-000-001 / task 00.05. Documented wealth and risk metrics, evidence grading, dependence-aware inference, validation, and registration requirements. Reviewed preregistration, stationary bootstrap and finance multiple-testing literature. Numerical risk limits and test settings remain experiment-specific. No historical performance was evaluated. Next: 00.06, simulator.
 
 Phase 00 / ACM-000-001 / task 00.06. Built the long-only monthly simulator with cash, dated rebalancing, self-funded trading costs, CPI endpoints, drawdowns, rolling windows and scenario-weighted log growth. Four synthetic smoke tests passed. No historical returns were simulated. Next: 00.07 independent verification.
+
+Phase 00 / ACM-000-001 / task 00.07. Independently derived synthetic expectations for rebalancing, two-sided fees, CPI and rolling windows, ruin, drawdowns and invalid data. Fixed spurious rounding drawdowns and precision loss in log growth. Both regression checks failed before the fixes. All 12 checks passed afterwards. Next: 00.08, Phase 01 registration.

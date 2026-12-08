@@ -32,4 +32,4 @@ Compare paths using the same months, starting wealth and currency. Subtract log 
 
 ## Verification status
 
-Run `python -m unittest discover -s tests -v`. The build checks cover hand-calculated synthetic compounding, cash-funded trading costs, drawdown and recovery, missing CPI, ruin, and rejection of missing calendar months. The separate 00.07 verification remains open.
+Run `python -m unittest discover -s tests -v`. The build checks cover hand-calculated synthetic compounding, cash-funded trading costs, drawdown and recovery, missing CPI, ruin, and rejection of missing calendar months. The [00.07 verification](simulator_verification.md) documents independent calculations, regression fixes and the expanded test suite.
