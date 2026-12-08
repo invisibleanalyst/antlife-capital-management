@@ -1,0 +1,38 @@
+# ACM-001 · Statistical evaluation framework
+
+Task 00.05 · 8 December 2026. This implements the approved protocol. Register numerical limits and exact tests under task 00.08. All examples below are synthetic.
+
+## What we are trying to maximise
+
+Maximise E[ln(W(T) / W(0))], subject to the registered capital-loss, liquidity, leverage and other risk limits. W(0) is positive starting wealth. W(T) is final wealth after the registered costs. Compare policies on the same horizon, currency and starting wealth, with no external cash flows in the initial simulator. Report the log-growth estimate and its equivalent compounded growth factor exp(mean log growth). With equal probabilities, final wealth of $80 or $125 from $100 gives mean log growth of zero, since 0.8 × 1.25 = 1. Average final dollars are $102.50. The objective reflects the impact of losses on compounding.
+
+A positive probability of zero terminal wealth makes the expected log objective negative infinity. Retain zero-wealth paths in calculations and report their frequency and the limits of the probability estimate. No observed ruin in a finite sample supplies limited evidence about rare events. For policies that can create negative equity, specify the insolvency and settlement rules before evaluation. Log wealth for negative equity is undefined. Register scenarios and constraints before comparing outcomes.
+
+## What to measure
+
+| Measure | Calculation and interpretation |
+|---|---|
+| Arithmetic and geometric returns | Arithmetic is the mean of period returns. Compound wealth by multiplying the gross returns 1 + r. Geometric per-period growth is the product raised to 1 / number of periods, minus 1. |
+| Terminal wealth distribution | Report wealth quantiles, mean log growth, and the proportion below a registered real or nominal floor. State the scenario weights or sampling window. |
+| Real wealth | Multiply nominal terminal wealth by starting CPI divided by ending CPI. Use USD and U.S. CPI for the first descriptive study. Keep nominal months even when real endpoints are missing. A multimonth calculation may cross a gap if both endpoints and all nominal returns are observed, subject to preregistration. Report the excluded windows. |
+| Benchmark comparison | Pair policy and benchmark by the same calendar path and horizon. With both wealth values positive, compare their log growth by subtraction. Evaluate absolute ruin and risk constraints separately so two zero terminal values do not produce an undefined comparison presented as a tie. Use buy-and-hold equities or Treasury bills as appropriate to the claim. |
+| Drawdown and recovery | The loss from the running peak as a percentage of that peak. Include starting wealth as a possible peak. Measure recovery from the peak month to the first return to that level. Report unrecovered episodes as open at sample end. Monthly observations miss intramonth losses. |
+| Expected shortfall | Report the average loss in the worst registered fraction of outcomes. State whether loss means a monthly return loss or a terminal wealth loss, and specify how ties and fractional tail counts are handled. |
+| Capital loss and ruin | Report modelled insolvency or ruin and the probability of breaching a registered capital floor. A terminal shortfall measures failure to reach a floor by the horizon. Permanent economic impairment requires separate evidence such as default, liquidation or a documented write-off. |
+| Costs and portfolio contribution | Report performance net of registered costs, alongside turnover and stress cases for costs, financing and liquidity as relevant. Compare the combined portfolio with and without the candidate at matched constraints. Factor attribution can test whether familiar exposures explain results when adequate factor data are available. |
+
+## Evidence and uncertainty
+
+1. **Description.** For the first historical comparisons, report reproducible summaries for declared windows and show how results change across predeclared horizons or periods. A historical count is a count for that dataset. Treat rolling windows as overlapping observations. Record the number of windows and the effective limits of the sample.
+2. **Confirmation.** Register the claim and null, economically meaningful effect, benchmark, dates, uncertainty procedure, evidence criteria and already-seen data. For predictive methods, separate development, validation and final testing in time. Walk forward using only information available at each decision and keep outcomes that overlap split boundaries out of the earlier fit. Once a final test influences a change, use fresh observations to confirm the changed version. [Nosek et al., preregistration](https://doi.org/10.1073/pnas.1708274114)
+3. **Uncertainty.** When a test needs inference and the assumptions fit, use a dependence-aware bootstrap on aligned monthly inputs and recompute the entire statistic, including any rolling windows, per draw. Keep policy and benchmark paths paired. Register method, block length and sensitivity alternatives, repetitions, seed and interval level. For real analyses, preserve observed calendar gaps and specify how the resampling method handles them. Use chronological regime checks and state when structural change or scarce tail events make a probability estimate inconclusive. [Politis and Romano, stationary bootstrap](https://doi.org/10.1080/01621459.1994.10476870)
+4. **Repeated tests.** List the full family of claims and variants. If several prespecified tests can each trigger the same confirmatory verdict, register a family-wise adjustment such as Holm. Report effect sizes and uncertainty with the adjusted decision rule. Exploratory searches stay in the record and require independent confirmation. [Harvey, Liu and Zhu, multiple testing in finance](https://www.nber.org/papers/w20592)
+5. **Verdict.** For an improvement claim, a supported result meets the registered meaningful effect and risk criteria with sufficient evidence. Contradicted requires evidence against the claim, such as an interval that rules out the stated benefit or a demonstrated violation of a required constraint. Otherwise use inconclusive. Define the exact decision rule for the claim before testing. Report why the verdict follows from the evidence.
+
+## Adversarial Findings
+
+Supporting searches covered preregistration, bootstrap resampling for dependent time series and finance-specific multiple testing. Challenging searches focused on the applicability of resampling and the danger of treating many comparisons as independent. The stationary bootstrap assumes weak dependence and stationarity. A century of observations can include structural changes, so a narrow model-based interval cannot resolve whether an effect persists across regimes. Resampling also cannot establish the probability of an event absent from the underlying observations without extra assumptions. The framework therefore calls for sensitivity checks and permits an inconclusive result. When practical implementation is claimed, stress costs and benchmark choice and test whether the result survives realistic constraints.
+
+## Registration record for task 00.08
+
+Record experiment ID and governing research question, claim type, null and minimum effect, data hashes and prior exposure, sample dates and currency, benchmark and matched horizon, wealth formula and costs, risk limits and insolvency rule, CPI treatment, uncertainty and multiplicity plan, adversarial checks, and criteria for all three verdicts. For each run preserve the registered specification, code revision, input manifest, outputs and limitations.
