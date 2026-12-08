@@ -9,5 +9,5 @@
 | 00.05 Statistical framework | Done | Wealth and risk metrics, uncertainty and verdict rules, and experiment registration requirements. See research/phase_00_infrastructure/statistical_framework.md. |
 | 00.06 Simulator | Done | Monthly Python engine and four passing synthetic smoke tests. See research/phase_00_infrastructure/simulator.md. |
 | 00.07 Independent verification | Done | 12 checks passed after two numerical fixes. See research/phase_00_infrastructure/simulator_verification.md. |
-| 00.08 Phase 01 registration | Open | Experiment specifications and evidence reports |
+| 00.08 Phase 01 registration | Done | Two locked descriptive experiments with hypotheses and supporting evidence. See research/phase_01_wealth/preregistration.md. |
 | 00.09 Closeout | Open | Internal report and Duane's approval |
