@@ -24,3 +24,4 @@ Phase 00 is closed. The initial Phase 01 batch is authorised for internal resear
 | 01.03 Synthesize findings and review the Phase 01 gate | Done | Initial benchmark batch complete. Phase 01 remains open. See research/phase_01_wealth/synthesis_and_gate_review.md. |
 | 01.04 Compounding and volatility | Done | ACM-001-003 verified the effect of a fixed-mean spread on compounded wealth. |
 | 01.05 Permanent loss, ruin and position size | Done | ACM-001-004 quantified how assumed odds and a wealth floor affect sizing in a synthetic scenario. |
+| 01.06 Diversification, timing and costs | Done | ACM-001-005 compared policy mixes, timing, fees and realised inflation groups. |

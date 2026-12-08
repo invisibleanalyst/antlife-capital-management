@@ -31,3 +31,5 @@ Phase 01 / task 01.03. Synthesised both registered experiments and reviewed cove
 Phase 01 / task 01.04 / ACM-001-003. Duane authorised the synthetic study. Committed registration before calculating results, independently checked five paths and recorded the verdict and limitations. Next proposed study: 01.05.
 
 Phase 01 / task 01.05 / ACM-001-004. Registered a synthetic default model, enumerated 1,024 paths per scenario, checked analytical expected log growth and ruin, and recorded both unconstrained and floor-constrained sizing across four probability assumptions. No market data were used. Next proposed study: 01.06.
+
+Phase 01 / task 01.06 / ACM-001-005. Registered before evaluating and ran the matched 1,084-window historical comparison. Verified source fingerprint and buy-and-hold decomposition, ran independent synthetic timing checks, and reported growth and drawdown trade-offs, fees and inflation groups. Next: 01.07 phase closeout.

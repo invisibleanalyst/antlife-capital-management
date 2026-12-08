@@ -1,0 +1,129 @@
+{
+  "input_sha256": "c6e6cf3c39d365dc63d9b67fdb233c95320e37e6c1b6bc0606734bdc8477c692",
+  "windows": 1084,
+  "primary_drawdown_wins": 1084,
+  "policies": {
+    "stocks": {
+      "median_wealth": 288.6280015416323,
+      "mean_log": 0.9951626681798555,
+      "mean_fees": 0,
+      "median_drawdown": 0.2985273547470001,
+      "worst_drawdown": 0.8365224657023864
+    },
+    "bills": {
+      "median_wealth": 129.41264637208548,
+      "mean_log": 0.3278405267649156,
+      "mean_fees": 0,
+      "median_drawdown": 0,
+      "worst_drawdown": 0.0008998599580108957
+    },
+    "60_hold": {
+      "median_wealth": 228.50700835836784,
+      "mean_log": 0.8030370058215978,
+      "mean_fees": 0,
+      "median_drawdown": 0.21141268373967237,
+      "worst_drawdown": 0.6327583524633706
+    },
+    "40_annual_0": {
+      "median_wealth": 186.79304325391914,
+      "mean_log": 0.642917772106236,
+      "mean_fees": 0,
+      "median_drawdown": 0.117795751178975,
+      "worst_drawdown": 0.45328109410196804
+    },
+    "40_annual_1": {
+      "median_wealth": 186.6916598102017,
+      "mean_log": 0.6422243322449258,
+      "mean_fees": 0.09643052327947431,
+      "median_drawdown": 0.117795751178975,
+      "worst_drawdown": 0.4535665839351145
+    },
+    "60_annual_0": {
+      "median_wealth": 219.85433782322266,
+      "mean_log": 0.7760893036116127,
+      "mean_fees": 0,
+      "median_drawdown": 0.17884764543463555,
+      "worst_drawdown": 0.6214484483399203
+    },
+    "60_annual_1": {
+      "median_wealth": 219.74907081479896,
+      "mean_log": 0.775406296096148,
+      "mean_fees": 0.10193062204509679,
+      "median_drawdown": 0.1788476454346356,
+      "worst_drawdown": 0.621664116638273
+    },
+    "80_annual_0": {
+      "median_wealth": 254.2740163238303,
+      "mean_log": 0.893623293068904,
+      "mean_fees": 0,
+      "median_drawdown": 0.24312852472816626,
+      "worst_drawdown": 0.7461460287332851
+    },
+    "80_annual_1": {
+      "median_wealth": 254.12656723885638,
+      "mean_log": 0.8931716408478162,
+      "mean_fees": 0.07177825177077296,
+      "median_drawdown": 0.24312852472816626,
+      "worst_drawdown": 0.7462523434522114
+    },
+    "60_monthly_0": {
+      "median_wealth": 218.42664064219724,
+      "mean_log": 0.765472895341264,
+      "mean_fees": 0,
+      "median_drawdown": 0.1795752640322319,
+      "worst_drawdown": 0.6340343667180381
+    },
+    "60_monthly_1": {
+      "median_wealth": 218.01095101644702,
+      "mean_log": 0.7633560891656572,
+      "mean_fees": 0.3109736232459876,
+      "median_drawdown": 0.1797043756479676,
+      "worst_drawdown": 0.6346016038898621
+    }
+  },
+  "inflation_counts": {
+    "under_3pct": 596,
+    "at_least_3pct": 487
+  },
+  "inflation": {
+    "under_3pct": {
+      "60_annual_1": {
+        "median_real": 165.76138427595305,
+        "shortfalls": 25
+      },
+      "stocks": {
+        "median_real": 209.4662886277888,
+        "shortfalls": 42
+      },
+      "bills": {
+        "median_real": 105.2304388401913,
+        "shortfalls": 268
+      }
+    },
+    "at_least_3pct": {
+      "60_annual_1": {
+        "median_real": 159.22487476730316,
+        "shortfalls": 105
+      },
+      "stocks": {
+        "median_real": 213.0051797555951,
+        "shortfalls": 92
+      },
+      "bills": {
+        "median_real": 100.71867219227359,
+        "shortfalls": 241
+      }
+    }
+  },
+  "correlations": {
+    "full": -0.017025035472509317,
+    "through_1975": -0.0666773770848181,
+    "from_1976": 0.006385939407834733
+  },
+  "gradual": {
+    "median_wealth": 276.6357721588297,
+    "mean_log": 0.9556630396614364,
+    "median_drawdown": 0.298527354747,
+    "wins": 300
+  }
+}
