@@ -1,6 +1,6 @@
 # ACM-001 · Phase 01 closeout
 
-8 December 2026 · Task 01.07 · Technical gate met for the Phase 01 research scope. Duane's approval to close and advance is pending.
+8 December 2026 · Task 01.07 · Technical gate met for the Phase 01 research scope. Duane approved closing and advancing on 8 December 2026.
 
 The programme asks Phase 01 to quantify how wealth grows, how capital is lost and what alternative investment decisions would have delivered. The governing objective remains to maximise E[ln(W(T) / W(0))] subject to registered loss, liquidity, leverage and other risk constraints.
 
@@ -19,8 +19,8 @@ The programme asks Phase 01 to quantify how wealth grows, how capital is lost an
 
 The individual reports contain the supporting and challenging source searches. The stock/bill results describe overlapping U.S. historical windows and gross research benchmarks with only specified example fees. Inflation groups use prices observed over the holding period and cannot be used as advance signals. Month-end drawdowns can omit deeper intramonth losses. The 60/40 mix reduced nominal drawdown but lost purchasing power more frequently than stocks alone in the higher-inflation group. The ruin and position-sizing exercises rely on synthetic defaults, probabilities and independence. They establish model behaviour and do not estimate real market ruin probabilities. The timing test used cash available at inception and idle cash yielding zero. An income-funded contribution plan would be a different question. Kenyan purchasing power, live implementation costs, additional asset classes and security-level permanent loss require different data and work.
 
-## Decision requested
+## Decision recorded
 
 The completed studies provide a reproducible baseline for wealth growth, capital loss and the opportunity cost of alternative choices within the documented scope. No investable edge or portfolio allocation has been validated. The Jupyter subprocess check and French commercial-use and redistribution permissions remain open. The existing Python workflow supports eligible internal analysis.
 
-Approve closing Phase 01 and opening Phase 02, The Origins of Investment Returns, for internal research. Phase 02 starts by prioritising documented return phenomena, checking source and replication feasibility, and registering the first replication before examining its results. Preserve existing results and their scope. Phase 02 execution remains locked until approval.
+Duane approved closing Phase 01 and opening Phase 02, The Origins of Investment Returns, for internal research. Phase 02 starts by prioritising documented return phenomena, checking source and replication feasibility, and registering the first replication before examining its results. Preserve existing results and their scope. Approval is recorded in DECISIONS.md.

@@ -35,3 +35,5 @@ Phase 01 / task 01.05 / ACM-001-004. Registered a synthetic default model, enume
 Phase 01 / task 01.06 / ACM-001-005. Registered before evaluating and ran the matched 1,084-window historical comparison. Verified source fingerprint and buy-and-hold decomposition, ran independent synthetic timing checks, and reported growth and drawdown trade-offs, fees and inflation groups. Next: 01.07 phase closeout.
 
 Phase 01 / task 01.07. Confirmed five completed experiments, reconciled the full Phase 01 mandate and documented the evidence and limitations in the closeout report. Technical gate met for the documented scope. Duane's progression approval is pending. No Phase 02 research was run.
+
+Duane approved the Phase 01 closeout and Phase 02 entry. Recorded the decision and the Phase 02 work outline. No replication has run.
