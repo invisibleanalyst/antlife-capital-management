@@ -1,0 +1,7 @@
+# ACM-001-003 · Compounding and volatility
+
+Registered 8 December 2026 for task 01.04 with Duane's authorisation. RQ-05. Synthetic arithmetic illustration with known identities and no prior historical data exposure relevant to this exercise.
+
+Start with $100 and apply two returns with full reinvestment. Compare steady (+5%, +5%) with mild (0%, +10%), wide (−20%, +30%) and severe (−50%, +60%) paths. Their arithmetic means are all 5%. Report terminal wealth, per-period geometric growth, log terminal growth, and the maximum drawdown at the two period ends. Repeat the wide path in reverse as a path-order sensitivity check. For the expected-log interpretation, give the two component returns equal probability in each of two independent draws. The primary comparison remains the fixed two-period paths. No costs, borrowing, withdrawals, inflation or extra risk acceptance thresholds. The paths are fully funded with strictly positive gross return factors.
+
+H0: increasing the symmetric spread at the fixed mean does not strictly lower log terminal growth across the four registered paths. A strictly decreasing sequence supports the alternative. A verified tie or reversal contradicts it. A mismatch between independent calculations or invalid inputs yields an inconclusive verdict. This is an exact illustration, with no statistical inference or claims about future investment returns. Use the fixed-mean product identity to corroborate the sequential calculation. Record the result and adversarial findings separately.
