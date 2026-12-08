@@ -10,4 +10,8 @@
 | 00.06 Simulator | Done | Monthly Python engine and four passing synthetic smoke tests. See research/phase_00_infrastructure/simulator.md. |
 | 00.07 Independent verification | Done | 12 checks passed after two numerical fixes. See research/phase_00_infrastructure/simulator_verification.md. |
 | 00.08 Phase 01 registration | Done | Two locked descriptive experiments with hypotheses and supporting evidence. See research/phase_01_wealth/preregistration.md. |
-| 00.09 Closeout | Report complete, approval pending | Technical gate reviewed for the two registered experiments. See research/phase_00_infrastructure/closeout.md. |
+| 00.09 Closeout | Approved | Technical gate reviewed for the two registered experiments. See research/phase_00_infrastructure/closeout.md. |
+
+## Phase 01 · The Mathematics of Wealth
+
+Phase 00 is closed. The initial Phase 01 batch is authorised for internal research. Execution has not started. Duane requested an outline first.
