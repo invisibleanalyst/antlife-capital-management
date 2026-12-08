@@ -33,3 +33,5 @@ Phase 01 / task 01.04 / ACM-001-003. Duane authorised the synthetic study. Commi
 Phase 01 / task 01.05 / ACM-001-004. Registered a synthetic default model, enumerated 1,024 paths per scenario, checked analytical expected log growth and ruin, and recorded both unconstrained and floor-constrained sizing across four probability assumptions. No market data were used. Next proposed study: 01.06.
 
 Phase 01 / task 01.06 / ACM-001-005. Registered before evaluating and ran the matched 1,084-window historical comparison. Verified source fingerprint and buy-and-hold decomposition, ran independent synthetic timing checks, and reported growth and drawdown trade-offs, fees and inflation groups. Next: 01.07 phase closeout.
+
+Phase 01 / task 01.07. Confirmed five completed experiments, reconciled the full Phase 01 mandate and documented the evidence and limitations in the closeout report. Technical gate met for the documented scope. Duane's progression approval is pending. No Phase 02 research was run.
