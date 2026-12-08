@@ -25,3 +25,5 @@ Duane approved the Phase 00 closeout and internal Phase 01 scope. Recorded appro
 Phase 01 / tasks 01.00–01.01. Reproduced the pinned data bundle bit-for-bit and ran registered nominal comparison ACM-001-001. All terminal balances matched an independent direct product. Logged the results and adversarial findings. Next: 01.02, ACM-001-002.
 
 Phase 01 / task 01.02 / ACM-001-002. Verified the pinned CSV and 1,083 eligible ten-year windows. Ran the registered real shortfall and nominal drawdown analyses, reproduced aggregate output byte-for-byte, cross-checked real balances and independently recalculated drawdowns. The registered historical claim is supported. Next: 01.03 synthesis and scope review.
+
+Phase 01 / task 01.03. Synthesised both registered experiments and reviewed coverage against the programme mandate. Recorded outstanding work on volatility, ruin, sizing, diversification, investment frequency, costs and economic environments. The initial batch is complete and Phase 01 remains open. No new experiments were run.

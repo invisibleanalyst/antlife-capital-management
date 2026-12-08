@@ -21,4 +21,4 @@ Phase 00 is closed. The initial Phase 01 batch is authorised for internal resear
 | 01.00 Verify pinned inputs | Done | Source and prepared output fingerprints matched the preregistration. |
 | 01.01 Compare nominal compounding | Done | ACM-001-001 completed. |
 | 01.02 Compare purchasing power and downside | Done | ACM-001-002 completed on 1,083 eligible ten-year windows. |
-| 01.03 Synthesize findings and review the Phase 01 gate | Open | Assess scope and outstanding Phase 01 questions before requesting progression. |
+| 01.03 Synthesize findings and review the Phase 01 gate | Done | Initial benchmark batch complete. Phase 01 remains open. See research/phase_01_wealth/synthesis_and_gate_review.md. |
