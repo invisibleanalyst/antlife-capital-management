@@ -2,4 +2,4 @@ id,experiment_id,null_hypothesis,status
 H-001,ACM-001-001,Mean paired 120-month nominal equity log-growth advantage is at or below zero in the registered sample,supported_in_sample
 H-002,ACM-001-002,Equity's 120-month real shortfall frequency is at least as high as Treasury bills in the registered sample,supported_in_sample
 H-003,ACM-001-003,Increasing the symmetric spread at the fixed mean does not strictly lower log terminal growth across the registered paths,alternative_supported
-H-004,ACM-001-004,The illustrative capital-floor constraint does not change the growth-maximising grid allocation in the base scenario,registered
+H-004,ACM-001-004,The illustrative capital-floor constraint does not change the growth-maximising grid allocation in the base scenario,alternative_supported

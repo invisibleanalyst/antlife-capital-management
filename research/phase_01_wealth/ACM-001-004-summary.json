@@ -1,0 +1,254 @@
+[
+  {
+    "success_probability": 0.6,
+    "grid": [
+      {
+        "stake_pct": 0,
+        "expected_log": 0,
+        "equivalent_terminal_usd": 100,
+        "floor_probability": 0,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 5,
+        "expected_log": 0.08756780746638985,
+        "equivalent_terminal_usd": 109.15162748868164,
+        "floor_probability": 0.03432448000000001,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 10,
+        "expected_log": 0.15041901619464393,
+        "equivalent_terminal_usd": 116.23211721,
+        "floor_probability": 0.26318356480000005,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 15,
+        "expected_log": 0.18849593625985245,
+        "equivalent_terminal_usd": 120.74321762860352,
+        "floor_probability": 0.39745331200000006,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 20,
+        "expected_log": 0.20135513550688866,
+        "equivalent_terminal_usd": 122.30590464,
+        "floor_probability": 0.48504217600000005,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 25,
+        "expected_log": 0.18813301807813465,
+        "equivalent_terminal_usd": 120.69940567016599,
+        "floor_probability": 0.6384719872000001,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 50,
+        "expected_log": -0.33979807359079517,
+        "equivalent_terminal_usd": 71.19140624999999,
+        "floor_probability": 0.8121069568,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 100,
+        "expected_log": null,
+        "equivalent_terminal_usd": 0,
+        "floor_probability": 0.9939533824,
+        "ruin_probability": 0.9939533824
+      }
+    ],
+    "unconstrained": 20,
+    "constrained": 5
+  },
+  {
+    "success_probability": 0.55,
+    "grid": [
+      {
+        "stake_pct": 0,
+        "expected_log": 0,
+        "equivalent_terminal_usd": 100,
+        "floor_probability": 0,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 5,
+        "expected_log": 0.037526078187898666,
+        "equivalent_terminal_usd": 103.82390721223959,
+        "floor_probability": 0.06389516988281246,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 10,
+        "expected_log": 0.050083668463568466,
+        "equivalent_terminal_usd": 105.13590582932197,
+        "floor_probability": 0.3690283370598632,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 15,
+        "expected_log": 0.03735550032338586,
+        "equivalent_terminal_usd": 103.80619866224822,
+        "floor_probability": 0.5075525958046874,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 20,
+        "expected_log": -0.0013774185471932634,
+        "equivalent_terminal_usd": 99.86235296583253,
+        "floor_probability": 0.5877852472089843,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 25,
+        "expected_log": -0.06727979380486032,
+        "equivalent_terminal_usd": 93.49335761153723,
+        "floor_probability": 0.729153927692578,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 50,
+        "expected_log": -0.8891042179248493,
+        "equivalent_terminal_usd": 41.10237756242553,
+        "floor_probability": 0.8754514765198242,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 100,
+        "expected_log": null,
+        "equivalent_terminal_usd": 0,
+        "floor_probability": 0.9974670483788086,
+        "ruin_probability": 0.9974670483788086
+      }
+    ],
+    "unconstrained": 10,
+    "constrained": 5
+  },
+  {
+    "success_probability": 0.5,
+    "grid": [
+      {
+        "stake_pct": 0,
+        "expected_log": 0,
+        "equivalent_terminal_usd": 100,
+        "floor_probability": 0,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 5,
+        "expected_log": -0.01251565109059265,
+        "equivalent_terminal_usd": 98.75623439452148,
+        "floor_probability": 0.109375,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 10,
+        "expected_log": -0.050251679267507204,
+        "equivalent_terminal_usd": 95.09900499,
+        "floor_probability": 0.4853515625,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 15,
+        "expected_log": -0.11378493561308109,
+        "equivalent_terminal_usd": 89.24498694288086,
+        "floor_probability": 0.6171875,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 20,
+        "expected_log": -0.20410997260127564,
+        "equivalent_terminal_usd": 81.53726976,
+        "floor_probability": 0.685546875,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 25,
+        "expected_log": -0.32269260568785585,
+        "equivalent_terminal_usd": 72.41964340209961,
+        "floor_probability": 0.80859375,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 50,
+        "expected_log": -1.4384103622589046,
+        "equivalent_terminal_usd": 23.73046875,
+        "floor_probability": 0.9228515625,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 100,
+        "expected_log": null,
+        "equivalent_terminal_usd": 0,
+        "floor_probability": 0.9990234375,
+        "ruin_probability": 0.9990234375
+      }
+    ],
+    "unconstrained": 0,
+    "constrained": 0
+  },
+  {
+    "success_probability": 0.45,
+    "grid": [
+      {
+        "stake_pct": 0,
+        "expected_log": 0,
+        "equivalent_terminal_usd": 100,
+        "floor_probability": 0,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 5,
+        "expected_log": -0.06255738036908398,
+        "equivalent_terminal_usd": 93.93591604916915,
+        "floor_probability": 0.17426850589843765,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 10,
+        "expected_log": -0.15058702699858292,
+        "equivalent_terminal_usd": 86.02028658762706,
+        "floor_probability": 0.6039751778918949,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 15,
+        "expected_log": -0.2649253715495481,
+        "equivalent_terminal_usd": 76.72632075035736,
+        "floor_probability": 0.7194125302890629,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 20,
+        "expected_log": -0.40684252665535814,
+        "equivalent_terminal_usd": 66.57490197722164,
+        "floor_probability": 0.7734041910332036,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 25,
+        "expected_log": -0.5781054175708517,
+        "equivalent_terminal_usd": 56.09601456692231,
+        "floor_probability": 0.8737356386300786,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 50,
+        "expected_log": -1.987716506592961,
+        "equivalent_terminal_usd": 13.700792520808482,
+        "floor_probability": 0.9558635654573248,
+        "ruin_probability": 0
+      },
+      {
+        "stake_pct": 100,
+        "expected_log": null,
+        "equivalent_terminal_usd": 0,
+        "floor_probability": 0.9996594937108404,
+        "ruin_probability": 0.9996594937108404
+      }
+    ],
+    "unconstrained": 0,
+    "constrained": 0
+  }
+]

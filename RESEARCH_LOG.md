@@ -29,3 +29,5 @@ Phase 01 / task 01.02 / ACM-001-002. Verified the pinned CSV and 1,083 eligible 
 Phase 01 / task 01.03. Synthesised both registered experiments and reviewed coverage against the programme mandate. Recorded outstanding work on volatility, ruin, sizing, diversification, investment frequency, costs and economic environments. The initial batch is complete and Phase 01 remains open. No new experiments were run.
 
 Phase 01 / task 01.04 / ACM-001-003. Duane authorised the synthetic study. Committed registration before calculating results, independently checked five paths and recorded the verdict and limitations. Next proposed study: 01.05.
+
+Phase 01 / task 01.05 / ACM-001-004. Registered a synthetic default model, enumerated 1,024 paths per scenario, checked analytical expected log growth and ruin, and recorded both unconstrained and floor-constrained sizing across four probability assumptions. No market data were used. Next proposed study: 01.06.
