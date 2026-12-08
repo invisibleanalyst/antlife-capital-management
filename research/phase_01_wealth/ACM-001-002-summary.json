@@ -1,0 +1,191 @@
+{
+  "input_sha256": "c6e6cf3c39d365dc63d9b67fdb233c95320e37e6c1b6bc0606734bdc8477c692",
+  "full": {
+    "12": {
+      "windows": 1192,
+      "eligible": 1191,
+      "exclusions": [
+        {
+          "first_return": "2024-11",
+          "last_return": "2025-10",
+          "missing_start_cpi": false,
+          "missing_end_cpi": true
+        }
+      ],
+      "equity_minus_bills_pp": -12.090680100755668,
+      "real_terminal_wealth": {
+        "equity": {
+          "shortfalls": 351,
+          "min": 38.03895939989199,
+          "p05": 75.24132912253823,
+          "median": 110.42086870777885,
+          "p95": 139.50627166937815,
+          "max": 274.57136837835344,
+          "ruin": 0,
+          "mean_log_growth": 0.06824620606708336
+        },
+        "bills": {
+          "shortfalls": 495,
+          "min": 83.86296260628039,
+          "p05": 93.46470811439178,
+          "median": 100.50595937817167,
+          "p95": 105.59446682478321,
+          "max": 113.38143959829071,
+          "ruin": 0,
+          "mean_log_growth": 0.0027521062755583936
+        }
+      }
+    },
+    "60": {
+      "windows": 1144,
+      "eligible": 1143,
+      "exclusions": [
+        {
+          "first_return": "2020-11",
+          "last_return": "2025-10",
+          "missing_start_cpi": false,
+          "missing_end_cpi": true
+        }
+      ],
+      "equity_minus_bills_pp": -27.64654418197725,
+      "real_terminal_wealth": {
+        "equity": {
+          "shortfalls": 232,
+          "min": 43.24144513090596,
+          "p05": 70.94776110032419,
+          "median": 147.57411150816543,
+          "p95": 237.00047334572355,
+          "max": 426.749364114671,
+          "ruin": 0,
+          "mean_log_growth": 0.3223450325357928
+        },
+        "bills": {
+          "shortfalls": 548,
+          "min": 72.24030001877597,
+          "p05": 78.18106723971403,
+          "median": 101.33089873262651,
+          "p95": 128.67466433448595,
+          "max": 152.7977160598544,
+          "ruin": 0,
+          "mean_log_growth": 0.008186753331440498
+        }
+      }
+    },
+    "120": {
+      "windows": 1084,
+      "eligible": 1083,
+      "exclusions": [
+        {
+          "first_return": "2015-11",
+          "last_return": "2025-10",
+          "missing_start_cpi": false,
+          "missing_end_cpi": true
+        }
+      ],
+      "equity_minus_bills_pp": -34.62603878116344,
+      "real_terminal_wealth": {
+        "equity": {
+          "shortfalls": 134,
+          "min": 60.04533640572926,
+          "p05": 77.641207201663,
+          "median": 211.4445865777588,
+          "p95": 381.1111049828267,
+          "max": 528.6757251810513,
+          "ruin": 0,
+          "mean_log_growth": 0.6721112694498375
+        },
+        "bills": {
+          "shortfalls": 509,
+          "min": 57.99952102952337,
+          "p05": 65.3275942159937,
+          "median": 102.76536432982593,
+          "p95": 137.81083723260517,
+          "max": 153.4715578314103,
+          "ruin": 0,
+          "mean_log_growth": 0.005237668549704093
+        }
+      }
+    }
+  },
+  "split": {
+    "through_1975": {
+      "windows": 475,
+      "eligible": 475,
+      "exclusions": [],
+      "equity_minus_bills_pp": -41.26315789473684,
+      "real_terminal_wealth": {
+        "equity": {
+          "shortfalls": 36,
+          "min": 61.93503760564499,
+          "p05": 83.59678056978757,
+          "median": 206.21852459087057,
+          "p95": 393.8119300158328,
+          "max": 528.6757251810513,
+          "ruin": 0,
+          "mean_log_growth": 0.6997681281307325
+        },
+        "bills": {
+          "shortfalls": 232,
+          "min": 57.99952102952337,
+          "p05": 60.35002149475211,
+          "median": 101.15651966991884,
+          "p95": 136.6078323232078,
+          "max": 153.4715578314103,
+          "ruin": 0,
+          "mean_log_growth": -0.06332550106473415
+        }
+      }
+    },
+    "from_1976": {
+      "windows": 490,
+      "eligible": 489,
+      "exclusions": [
+        {
+          "first_return": "2015-11",
+          "last_return": "2025-10",
+          "missing_start_cpi": false,
+          "missing_end_cpi": true
+        }
+      ],
+      "equity_minus_bills_pp": -33.537832310838446,
+      "real_terminal_wealth": {
+        "equity": {
+          "shortfalls": 27,
+          "min": 60.04533640572926,
+          "p05": 90.58297032716057,
+          "median": 243.22618250691784,
+          "p95": 377.9597663503043,
+          "max": 458.14399542674266,
+          "ruin": 0,
+          "mean_log_growth": 0.7997290273469663
+        },
+        "bills": {
+          "shortfalls": 191,
+          "min": 81.77862197842332,
+          "p05": 85.50663121407965,
+          "median": 111.29629624346326,
+          "p95": 142.37807059239495,
+          "max": 146.57208408136017,
+          "ruin": 0,
+          "mean_log_growth": 0.07843058188818697
+        }
+      }
+    }
+  },
+  "nominal_downside": {
+    "equity": {
+      "drawdown": 0.8365224657023863,
+      "peak": "1929-08",
+      "trough": "1932-06",
+      "recovery": "1945-01",
+      "months": 185
+    },
+    "bills": {
+      "drawdown": 0.0008998599580105626,
+      "peak": "1938-10",
+      "trough": "1941-04",
+      "recovery": "1942-03",
+      "months": 41
+    }
+  }
+}
