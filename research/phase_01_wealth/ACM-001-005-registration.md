@@ -1,0 +1,15 @@
+# ACM-001-005 · Diversification, timing and costs
+
+Registered 8 December 2026 for task 01.06 with Duane's authorisation. RQ-05. Use the [pinned monthly USD benchmark data](../../data/metadata/acm-000-001-2026-12-08.json), July 1926 through September 2026. Prior exposure includes the completed standalone benchmark comparisons. All results are descriptive.
+
+## Portfolio comparison
+
+Use all 1,084 paired 120-month windows, starting each with $100 fully invested at the initial weights. Compare stocks only, Treasury bills only, and 40%, 60% and 80% equity mixes with the balance in bills. For the three mixes use annual rebalancing, at the start of months 13, 25 and so on. For the 60% equity mix also compare buy-and-hold and monthly resets starting in month 2. No initial or terminal execution charge. For the reset policies run zero fee and a 0.10% illustrative fee per dollar bought or sold of either sleeve. No leverage, shorting, flows or taxes. Treat both sleeves as traded assets for the turnover charge, consistent across reset policies. Use gross benchmark returns before the modelled trade cost.
+
+Report median nominal terminal wealth, mean log terminal growth, average dollar trading costs, median and worst nominal month-end drawdown by policy. Drawdown starts from initial wealth. The primary comparison is 60% equity with annual rebalancing and the registered fee versus 100% equity. Count paired windows in which the mix had a strictly smaller maximum drawdown. H0: the mix had a strictly smaller drawdown in at most half the paired windows. More than half supports the alternative, at most half contradicts it, and failed validation or an undefined comparison is inconclusive. Report the primary mix's mean log-growth difference even if it trades growth for lower drawdown.
+
+For inflation context, use matched windows with observed CPI endpoints and classify their realised annualised inflation as below 3% or at least 3%. Report counts, median terminal real wealth and purchasing-power shortfall frequency for the primary mix and both benchmarks. The categories describe the inflation actually experienced over each window and supply no timing signal. Report Pearson monthly stock/bill return correlations overall and in the two existing chronological splits (through 1975 and from 1976). Correlations are descriptions, not causal evidence.
+
+## Funding-timing comparison
+
+Run a separate matched comparison over the same windows. All $100 is available at inception. Compare putting it all in stocks immediately with placing $100/12 at the start of each of the first 12 months into stocks. Hold undeployed funds in zero-return cash to isolate deployment timing. Thereafter hold stocks. Assume zero trading costs in this timing-only comparison. This is a pre-funded portfolio comparison with no external contributions. Report median wealth, mean log growth, median drawdown and the count of windows in which gradual deployment finished ahead. No additional significance or acceptance threshold. Keep this comparison separate from the fee stress.
