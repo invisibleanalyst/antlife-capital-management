@@ -1,0 +1,9 @@
+# ACM-001-004 · Permanent loss, ruin and position size
+
+Registered 8 December 2026 for task 01.05 with Duane's authorisation. RQ-05. Synthetic model only. Start at $100. Each of 10 independent opportunities doubles the amount invested on success or defaults with zero recovery. Invest the same fraction of current wealth each round. The remainder stays in zero-return cash. No leverage, shorting, inflation, costs or external flows. A default permanently destroys the stake in that opportunity. Portfolio ruin means wealth reaches zero, which is absorbing.
+
+Base success probability is 60%. Stress values are 55%, 50% and 45%. Compare allocations of 0%, 5%, 10%, 15%, 20%, 25%, 50% and 100%. For each pair of probability and allocation, enumerate all 1,024 success/default paths, weighting by p^wins × (1−p)^losses. Record expected log terminal wealth relative to starting wealth, its equivalent terminal balance, probability of ruin, and probability of falling strictly below $80 at any round end. The illustrative capital constraint permits at most a 10% probability of breaching $80. Choose the highest expected log growth among feasible grid points, with ties going to smaller allocations. These thresholds are illustrative research inputs.
+
+Cross-check expected log growth using 10 × [p ln(1+f) + (1−p) ln(1−f)] and ruin using 1−p^10 for a 100% stake. Compare the grid with continuous unconstrained Kelly, f = max(0, 2p−1), under this model. Any positive probability of ruin gives negative-infinite expected log growth.
+
+H0: at p = 60%, imposing the illustrative capital-floor constraint does not change the growth-maximising allocation on the registered grid. Different verified optima support the alternative, identical optima contradict it, and a failed calculation check is inconclusive. Report stress outcomes regardless of how they compare with the base case. No historical observations or statistical inference.
