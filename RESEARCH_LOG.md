@@ -11,3 +11,5 @@ Phase 00 / ACM-000-001 / tasks 00.02 and 00.03. Rebuilt a clean Python 3.12 envi
 Phase 00 / ACM-000-001 / task 00.04. Built and verified monthly data preparation, SHA-256 provenance and CPI endpoint flags. Fresh official downloads matched the audited hashes. Two runs produced identical bundles, and synthetic input and overwrite checks passed. Recorded the verification manifest and documented the workflow. Next: task 00.05, statistical evaluation framework.
 
 Phase 00 / ACM-000-001 / task 00.05. Documented wealth and risk metrics, evidence grading, dependence-aware inference, validation, and registration requirements. Reviewed preregistration, stationary bootstrap and finance multiple-testing literature. Numerical risk limits and test settings remain experiment-specific. No historical performance was evaluated. Next: 00.06, simulator.
+
+Phase 00 / ACM-000-001 / task 00.06. Built the long-only monthly simulator with cash, dated rebalancing, self-funded trading costs, CPI endpoints, drawdowns, rolling windows and scenario-weighted log growth. Four synthetic smoke tests passed. No historical returns were simulated. Next: 00.07 independent verification.
