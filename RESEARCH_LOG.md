@@ -21,3 +21,5 @@ Phase 00 / ACM-000-001 / task 00.08. Registered two descriptive Phase 01 experim
 Phase 00 / ACM-000-001 / task 00.09. Re-ran all 12 simulator checks against the registered repository revision using Python 3.12.16. Recorded evidence, resource requirements, scope and open limitations in the closeout report. Technical gate met for the registered internal descriptive batch. Formal approval pending. No Phase 01 experiment ran.
 
 Duane approved the Phase 00 closeout and internal Phase 01 scope. Recorded approval and prepared the Phase 01 outline at his request. No Phase 01 experiments were run.
+
+Phase 01 / tasks 01.00–01.01. Reproduced the pinned data bundle bit-for-bit and ran registered nominal comparison ACM-001-001. All terminal balances matched an independent direct product. Logged the results and adversarial findings. Next: 01.02, ACM-001-002.

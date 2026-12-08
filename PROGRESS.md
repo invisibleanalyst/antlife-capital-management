@@ -14,4 +14,11 @@
 
 ## Phase 01 · The Mathematics of Wealth
 
-Phase 00 is closed. The initial Phase 01 batch is authorised for internal research. Execution has not started. Duane requested an outline first.
+Phase 00 is closed. The initial Phase 01 batch is authorised for internal research. Execution began after Duane reviewed the outline.
+
+| Task | Status | Evidence |
+|---|---|---|
+| 01.00 Verify pinned inputs | Done | Source and prepared output fingerprints matched the preregistration. |
+| 01.01 Compare nominal compounding | Done | ACM-001-001 completed. |
+| 01.02 Compare purchasing power and downside | Open | ACM-001-002 registered. |
+| 01.03 Synthesize findings and review the Phase 01 gate | Open | Assess scope and outstanding Phase 01 questions before requesting progression. |
