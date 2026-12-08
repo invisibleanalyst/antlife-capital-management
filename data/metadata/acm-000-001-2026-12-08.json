@@ -1,0 +1,40 @@
+{
+  "cpi_blank_source_months": [
+    "2025-10"
+  ],
+  "cpi_unavailable_endpoints": [
+    {
+      "cpi_status": "missing_end",
+      "month": "2025-10"
+    },
+    {
+      "cpi_status": "missing_start",
+      "month": "2025-11"
+    }
+  ],
+  "output": {
+    "filename": "monthly.csv",
+    "rows": 1203,
+    "sha256": "c6e6cf3c39d365dc63d9b67fdb233c95320e37e6c1b6bc0606734bdc8477c692"
+  },
+  "schema_version": 1,
+  "sources": {
+    "DS-001": {
+      "filename": "french.zip",
+      "first": "1926-07",
+      "last": "2026-09",
+      "months": 1203,
+      "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip"
+    },
+    "DS-002": {
+      "filename": "cpi.csv",
+      "first": "1913-01",
+      "last": "2026-10",
+      "months": 1366,
+      "sha256": "0e1fc35d62c4b76698418b4e6a8f259ca23407a52bf3f5971597afe0388cadfc",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS"
+    }
+  },
+  "transform_sha256": "9094b6f48fb20cc198554858984bff45bab642352ae9bd7d419fe58cad737612"
+}

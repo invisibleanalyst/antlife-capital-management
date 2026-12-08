@@ -5,7 +5,7 @@
 | 00.01 Protocol | Approved | PROTOCOL.md and DECISIONS.md |
 | 00.02 Research environment | Verified with limitation | Clean Linux environment install and in-process IPython notebook check passed. Separate Jupyter process verification is pending on a socket-enabled host. |
 | 00.03 Data feasibility | Verified for descriptive scope | French and CPI files checked. October 2025 CPI gap documented. French commercial reuse and republication permissions unresolved. |
-| 00.04 Data architecture | Open | Source manifest, transformations and quality checks |
+| 00.04 Data architecture | Done for initial sources | Reproducible monthly bundle, source fingerprints and missing CPI flags. See research/phase_00_infrastructure/data_architecture.md. |
 | 00.05 Statistical framework | Open | Experiment-specific evaluation and uncertainty rules |
 | 00.06 Simulator | Open | Reproducible Python engine |
 | 00.07 Independent verification | Open | Tests against hand calculations |
