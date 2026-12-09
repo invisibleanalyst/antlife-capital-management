@@ -37,3 +37,7 @@ Phase 01 / task 01.06 / ACM-001-005. Registered before evaluating and ran the ma
 Phase 01 / task 01.07. Confirmed five completed experiments, reconciled the full Phase 01 mandate and documented the evidence and limitations in the closeout report. Technical gate met for the documented scope. Duane's progression approval is pending. No Phase 02 research was run.
 
 Duane approved the Phase 01 closeout and Phase 02 entry. Recorded the decision and the Phase 02 work outline. No replication has run.
+
+## 2026-12-09
+
+Phase 02 / task 02.00. Mapped eight return topics to published studies and candidate datasets. Prioritised the Jordà et al. equity-versus-bill comparison for data and method verification. No replication calculations ran.
