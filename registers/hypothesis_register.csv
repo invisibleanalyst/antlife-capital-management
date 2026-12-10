@@ -4,3 +4,4 @@ H-002,ACM-001-002,Equity's 120-month real shortfall frequency is at least as hig
 H-003,ACM-001-003,Increasing the symmetric spread at the fixed mean does not strictly lower log terminal growth across the registered paths,alternative_supported
 H-004,ACM-001-004,The illustrative capital-floor constraint does not change the growth-maximising grid allocation in the base scenario,alternative_supported
 H-005,ACM-001-005,The annual costed 60 percent equity mix improves maximum drawdown in at most half of matched windows,alternative_supported
+H-006,REP-001,At least one registered mean fails to match the journal value at displayed precision after verified execution,registered

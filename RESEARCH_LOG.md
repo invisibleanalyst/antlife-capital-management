@@ -45,3 +45,5 @@ Phase 02 / task 02.00. Mapped eight return topics to published studies and candi
 ## 2026-12-10
 
 Phase 02 / task 02.01. Verified the authors' Dataverse archive, checked Stata inputs and table code, and reproduced published sample counts without computing returns. Next: 02.02 preregistration.
+
+Phase 02 / task 02.02. Froze the six Table II mean cells, sample counts, source hashes, computation method and verdict rules for REP-001. No replication was run. Next: 02.03.
