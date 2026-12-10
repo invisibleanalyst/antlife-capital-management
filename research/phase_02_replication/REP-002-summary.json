@@ -1,0 +1,54 @@
+{
+  "Market-cap weight": {
+    "1963\u20131990": {
+      "months": 330,
+      "annual_arithmetic_gap": 0.06786545454545453,
+      "cheap_cagr": 0.1492826411414041,
+      "expensive_cagr": 0.07680750967575833
+    },
+    "1991\u20132025": {
+      "months": 420,
+      "annual_arithmetic_gap": 0.018902857142857138,
+      "cheap_cagr": 0.12741945149703282,
+      "expensive_cagr": 0.12018098649688991
+    },
+    "1991\u20132007": {
+      "months": 204,
+      "annual_arithmetic_gap": 0.08905294117647058,
+      "cheap_cagr": 0.1978720269102714,
+      "expensive_cagr": 0.09757577639286086
+    },
+    "2008\u20132025": {
+      "months": 216,
+      "annual_arithmetic_gap": -0.04735000000000001,
+      "cheap_cagr": 0.0646898605770041,
+      "expensive_cagr": 0.14195767803424464
+    }
+  },
+  "Equal weight": {
+    "1963\u20131990": {
+      "months": 330,
+      "annual_arithmetic_gap": 0.12326545454545454,
+      "cheap_cagr": 0.18935791555033177,
+      "expensive_cagr": 0.047036064204889705
+    },
+    "1991\u20132025": {
+      "months": 420,
+      "annual_arithmetic_gap": 0.11132857142857142,
+      "cheap_cagr": 0.18939276568682994,
+      "expensive_cagr": 0.061856187434342846
+    },
+    "1991\u20132007": {
+      "months": 204,
+      "annual_arithmetic_gap": 0.17309999999999998,
+      "cheap_cagr": 0.2735996387942281,
+      "expensive_cagr": 0.054823233080413925
+    },
+    "2008\u20132025": {
+      "months": 216,
+      "annual_arithmetic_gap": 0.05298888888888888,
+      "cheap_cagr": 0.11498257995722816,
+      "expensive_cagr": 0.06854147321046433
+    }
+  }
+}

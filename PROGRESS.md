@@ -34,3 +34,5 @@ Phase 01 is closed. Phase 02 is authorised. See the [task checklist](research/ph
 Tasks 02.03 and 02.04 are complete for REP-001. See [robustness results](research/phase_02_replication/02.04_REP-001_results.md). Next: 02.05, remaining studies.
 
 02.05 is underway. REP-005 partially reproduced the selected findings. See [time-series momentum results](research/phase_02_replication/REP-005-results.md).
+
+REP-002 completed as a directional portfolio-series check. See [value results](research/phase_02_replication/REP-002-results.md).

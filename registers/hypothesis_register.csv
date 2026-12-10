@@ -6,3 +6,4 @@ H-004,ACM-001-004,The illustrative capital-floor constraint does not change the 
 H-005,ACM-001-005,The annual costed 60 percent equity mix improves maximum drawdown in at most half of matched windows,alternative_supported
 H-006,REP-001,At least one registered mean fails to match the journal value at displayed precision after verified execution,alternative_supported
 H-007,REP-005,At least one of the three registered Figure 3 features fails to match,observed_endpoint_mismatch
+H-008,REP-002,The original-period equal-weight cheap-minus-expensive annualised arithmetic gap is nonpositive,alternative_supported_under_proxy
