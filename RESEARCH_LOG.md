@@ -41,3 +41,7 @@ Duane approved the Phase 01 closeout and Phase 02 entry. Recorded the decision a
 ## 2026-12-09
 
 Phase 02 / task 02.00. Mapped eight return topics to published studies and candidate datasets. Prioritised the Jordà et al. equity-versus-bill comparison for data and method verification. No replication calculations ran.
+
+## 2026-12-10
+
+Phase 02 / task 02.01. Verified the authors' Dataverse archive, checked Stata inputs and table code, and reproduced published sample counts without computing returns. Next: 02.02 preregistration.

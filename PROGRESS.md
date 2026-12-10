@@ -29,4 +29,4 @@ Phase 00 is closed. The initial Phase 01 batch is authorised for internal resear
 
 ## Phase 02 · The Origins of Investment Returns
 
-Phase 01 is closed. Phase 02 is authorised. See the [task checklist](research/phase_02_replication/README.md). Task 02.00 is complete. REP-001 is first. Next: 02.01, data and method verification. See [the scope and priorities](research/phase_02_replication/02.00_scope_and_priorities.md).
+Phase 01 is closed. Phase 02 is authorised. See the [task checklist](research/phase_02_replication/README.md). Task 02.00 is complete. REP-001 is first. Task 02.01 is complete. Next: 02.02 preregistration. See [REP-001 feasibility](research/phase_02_replication/02.01_equity_premium_feasibility.md). See [the scope and priorities](research/phase_02_replication/02.00_scope_and_priorities.md).
