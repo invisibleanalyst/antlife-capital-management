@@ -51,3 +51,5 @@ Phase 02 / task 02.02. Froze the six Table II mean cells, sample counts, source 
 Phase 02 / task 02.03. Reproduced all six registered Table II means and both counts. Fixed a single-precision arithmetic issue without changing the registered method. Full and second-panel arithmetic premiums were positive. Next: 02.04 robustness.
 
 Phase 02 / task 02.04. Registered and ran REP-001 sensitivity checks. The historical premium remained positive across all registered aggregate variants. Preserved country results and recorded limits. Baseline and repeated-run output checks passed. Next: 02.05.
+
+Phase 02 / task 02.05 / REP-005. Recalculated the pinned AQR factors. Both crisis directions matched, while the Figure 3 endpoint missed the registered range. Verified the published visual, checked the compounding and recorded the unresolved discrepancy. Next: REP-002 value.

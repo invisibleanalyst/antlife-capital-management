@@ -1,0 +1,53 @@
+{
+  "input_sha256": "91bdbae6366ccb0693581b690236dc14862562a98ee83052c4f440f8b6ae0db8",
+  "months": 300,
+  "metrics": {
+    "Diversified": {
+      "ending_index": 5760.7894028935025,
+      "annualised_mean": 0.170753471208,
+      "annualised_volatility": 0.1232979423557748,
+      "annualised_sharpe": 1.3848850025030652,
+      "compound_annual_growth": 0.17603238139478683,
+      "max_drawdown": 0.15231594938760684
+    },
+    "Equity indices": {
+      "ending_index": 12344.23262911319,
+      "annualised_mean": 0.23408946974400002,
+      "annualised_volatility": 0.2831060116564863,
+      "annualised_sharpe": 0.8268615292706616,
+      "compound_annual_growth": 0.21243527642409887,
+      "max_drawdown": 0.47602141767073747
+    },
+    "Currencies": {
+      "ending_index": 2118.496234454982,
+      "annualised_mean": 0.140527057196,
+      "annualised_volatility": 0.1891255038189679,
+      "annualised_sharpe": 0.743035996512207,
+      "compound_annual_growth": 0.1299028598163252,
+      "max_drawdown": 0.2959537059582713
+    },
+    "Fixed income": {
+      "ending_index": 8112.259529245415,
+      "annualised_mean": 0.221287362644,
+      "annualised_volatility": 0.29789032518303205,
+      "annualised_sharpe": 0.7428484376188953,
+      "compound_annual_growth": 0.1922454493180703,
+      "max_drawdown": 0.5537215891618751
+    },
+    "Commodities": {
+      "ending_index": 2911.8979375137847,
+      "annualised_mean": 0.144750583544,
+      "annualised_volatility": 0.13619507965216943,
+      "annualised_sharpe": 1.0628180101196063,
+      "compound_annual_growth": 0.14437153312657203,
+      "max_drawdown": 0.19435597152205797
+    }
+  },
+  "late_2008": 0.24963661986425945,
+  "spring_2009": -0.13539533411599047,
+  "checks": {
+    "endpoint": false,
+    "late_2008": true,
+    "spring_2009": true
+  }
+}
