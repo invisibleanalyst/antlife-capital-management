@@ -1,0 +1,60 @@
+{
+  "archive_sha256": "7cf356d67e8c97aae2fa02618dc0344a7145638a737c85af808e1448549e445a",
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "panels": {
+    "full": {
+      "country_years": 1767,
+      "metrics": {
+        "equity_pct": {
+          "computed": 6.875148664362694,
+          "displayed": "6.88",
+          "published": "6.88",
+          "residual": -0.004851335637305887,
+          "match": true
+        },
+        "bills_pct": {
+          "computed": 1.027102221503525,
+          "displayed": "1.03",
+          "published": "1.03",
+          "residual": -0.0028977784964749898,
+          "match": true
+        },
+        "premium_pp": {
+          "computed": 5.848046442859169,
+          "displayed": "5.85",
+          "published": "5.85",
+          "residual": -0.001953557140830675,
+          "match": true
+        }
+      }
+    },
+    "1950_onward": {
+      "country_years": 1022,
+      "metrics": {
+        "equity_pct": {
+          "computed": 8.29636088151915,
+          "displayed": "8.30",
+          "published": "8.30",
+          "residual": -0.003639118480851522,
+          "match": true
+        },
+        "bills_pct": {
+          "computed": 0.8762842659355516,
+          "displayed": "0.88",
+          "published": "0.88",
+          "residual": -0.0037157340644483616,
+          "match": true
+        },
+        "premium_pp": {
+          "computed": 7.420076615583597,
+          "displayed": "7.42",
+          "published": "7.42",
+          "residual": 7.661558359739473e-05,
+          "match": true
+        }
+      }
+    }
+  },
+  "verdict": "reproduced"
+}
