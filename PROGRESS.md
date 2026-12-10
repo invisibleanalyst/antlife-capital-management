@@ -36,3 +36,5 @@ Tasks 02.03 and 02.04 are complete for REP-001. See [robustness results](researc
 02.05 is underway. REP-005 partially reproduced the selected findings. See [time-series momentum results](research/phase_02_replication/REP-005-results.md).
 
 REP-002 completed as a directional portfolio-series check. See [value results](research/phase_02_replication/REP-002-results.md).
+
+REP-003 completed as an operating-profitability proxy check and a comparison with the broader quality literature. See [profitability and quality](research/phase_02_replication/02.05_profitability_and_quality).

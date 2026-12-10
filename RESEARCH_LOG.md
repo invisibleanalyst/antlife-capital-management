@@ -55,3 +55,5 @@ Phase 02 / task 02.04. Registered and ran REP-001 sensitivity checks. The histor
 Phase 02 / task 02.05 / REP-005. Recalculated the pinned AQR factors. Both crisis directions matched, while the Figure 3 endpoint missed the registered range. Verified the published visual, checked the compounding and recorded the unresolved discrepancy. Next: REP-002 value.
 
 Phase 02 / task 02.05 / REP-002. Preregistered and ran a directional French book-to-market decile check. Original-period direction held. Weighting methods gave opposite signs from 2008 through 2025. Recorded the chart, aggregate results and limits of the proxy comparison. Next: REP-003.
+
+Phase 02 / task 02.05 / REP-003. Preregistered and ran the operating-profitability proxy, compared definitions against gross profitability and composite quality, and saved the chart and repeated-run output. Next: REP-004.

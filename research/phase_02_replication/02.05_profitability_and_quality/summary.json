@@ -1,0 +1,42 @@
+{
+  "Market-cap weight": {
+    "1963\u20132010": {
+      "months": 570,
+      "annual_arithmetic_gap": 0.02458736842105263,
+      "high_profit_cagr": 0.1057014333732944,
+      "low_profit_cagr": 0.0649444095388001
+    },
+    "2011\u20132025": {
+      "months": 180,
+      "annual_arithmetic_gap": 0.056319999999999995,
+      "high_profit_cagr": 0.16542618543489018,
+      "low_profit_cagr": 0.08593214942670979
+    },
+    "1963\u20132025": {
+      "months": 750,
+      "annual_arithmetic_gap": 0.0322032,
+      "high_profit_cagr": 0.11975014771349168,
+      "low_profit_cagr": 0.06994417501710726
+    }
+  },
+  "Equal weight": {
+    "1963\u20132010": {
+      "months": 570,
+      "annual_arithmetic_gap": 0.003004210526315788,
+      "high_profit_cagr": 0.1382232609756926,
+      "low_profit_cagr": 0.11972754618814507
+    },
+    "2011\u20132025": {
+      "months": 180,
+      "annual_arithmetic_gap": 0.04820666666666665,
+      "high_profit_cagr": 0.08924994295105138,
+      "low_profit_cagr": 0.023820276420204234
+    },
+    "1963\u20132025": {
+      "months": 750,
+      "annual_arithmetic_gap": 0.013852799999999995,
+      "high_profit_cagr": 0.12627249467828316,
+      "low_profit_cagr": 0.09592059813845655
+    }
+  }
+}
