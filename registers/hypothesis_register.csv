@@ -8,3 +8,4 @@ H-006,REP-001,At least one registered mean fails to match the journal value at d
 H-007,REP-005,At least one of the three registered Figure 3 features fails to match,observed_endpoint_mismatch
 H-008,REP-002,The original-period equal-weight cheap-minus-expensive annualised arithmetic gap is nonpositive,alternative_supported_under_proxy
 H-009,REP-003,The original-period market-cap-weighted high-minus-low profitability gap is nonpositive,alternative_supported_under_proxy
+H-010,REP-004,The original-period equal-weighted winner-minus-loser annualised arithmetic gap is nonpositive,alternative_supported_under_proxy

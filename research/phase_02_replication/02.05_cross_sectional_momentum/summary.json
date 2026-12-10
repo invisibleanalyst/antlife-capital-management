@@ -1,0 +1,70 @@
+{
+  "Market-cap weight": {
+    "1965\u20131989": {
+      "worst_month": 197501,
+      "worst_monthly_gap": -0.19729999999999998,
+      "months": 300,
+      "annual_arithmetic_gap": 0.196756,
+      "winner_cagr": 0.19459334513966908,
+      "loser_cagr": -0.020860358111940647
+    },
+    "1990\u20132025": {
+      "worst_month": 200904,
+      "worst_monthly_gap": -0.4518,
+      "months": 432,
+      "annual_arithmetic_gap": 0.09539444444444445,
+      "winner_cagr": 0.14626328619581308,
+      "loser_cagr": 0.011226293670102416
+    },
+    "1990\u20132007": {
+      "worst_month": 200101,
+      "worst_monthly_gap": -0.4184,
+      "months": 216,
+      "annual_arithmetic_gap": 0.16715000000000002,
+      "winner_cagr": 0.17908460623387512,
+      "loser_cagr": -0.018544192353820654
+    },
+    "2008\u20132025": {
+      "worst_month": 200904,
+      "worst_monthly_gap": -0.4518,
+      "months": 216,
+      "annual_arithmetic_gap": 0.023638888888888904,
+      "winner_cagr": 0.11435558935607415,
+      "loser_cagr": 0.041899807452581816
+    }
+  },
+  "Equal weight": {
+    "1965\u20131989": {
+      "worst_month": 197501,
+      "worst_monthly_gap": -0.27860000000000007,
+      "months": 300,
+      "annual_arithmetic_gap": 0.15954,
+      "winner_cagr": 0.22811396928201355,
+      "loser_cagr": 0.040590046545768255
+    },
+    "1990\u20132025": {
+      "worst_month": 200101,
+      "worst_monthly_gap": -0.6077,
+      "months": 432,
+      "annual_arithmetic_gap": 0.07803055555555555,
+      "winner_cagr": 0.15910511171643438,
+      "loser_cagr": 0.03988211083653148
+    },
+    "1990\u20132007": {
+      "worst_month": 200101,
+      "worst_monthly_gap": -0.6077,
+      "months": 216,
+      "annual_arithmetic_gap": 0.11994444444444444,
+      "winner_cagr": 0.23802684250540196,
+      "loser_cagr": 0.0691904557795342
+    },
+    "2008\u20132025": {
+      "worst_month": 200904,
+      "worst_monthly_gap": -0.3696,
+      "months": 216,
+      "annual_arithmetic_gap": 0.03611666666666667,
+      "winner_cagr": 0.08521448314341029,
+      "loser_cagr": 0.011377157916582226
+    }
+  }
+}
