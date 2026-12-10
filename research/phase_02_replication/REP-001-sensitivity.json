@@ -1,0 +1,217 @@
+{
+  "archive_sha256": "7cf356d67e8c97aae2fa02618dc0344a7145638a737c85af808e1448549e445a",
+  "groups": {
+    "baseline": {
+      "country_years": 1767,
+      "premium_pp": 5.848046442859169,
+      "change_vs_baseline_pp": 0.0
+    },
+    "us_only": {
+      "country_years": 125,
+      "premium_pp": 6.945787579762419,
+      "change_vs_baseline_pp": 1.0977411369032497
+    },
+    "exclude_us": {
+      "country_years": 1642,
+      "premium_pp": 5.764479060329993,
+      "change_vs_baseline_pp": -0.08356738252917584
+    },
+    "equal_country_weights": {
+      "country_years": 1767,
+      "countries": 16,
+      "premium_pp": 5.90354157537335,
+      "change_vs_baseline_pp": 0.05549513251418059
+    },
+    "pre_1950": {
+      "country_years": 745,
+      "premium_pp": 3.6915164609472675,
+      "change_vs_baseline_pp": -2.1565299819119015
+    },
+    "1950_onward": {
+      "country_years": 1022,
+      "premium_pp": 7.420076615583597,
+      "change_vs_baseline_pp": 1.5720301727244284
+    },
+    "omit_war_years": {
+      "country_years": 1610,
+      "premium_pp": 5.824798864972243,
+      "change_vs_baseline_pp": -0.02324757788692633
+    },
+    "stocks_bills_only": {
+      "country_years": 2118,
+      "premium_pp": 6.051855254073332,
+      "change_vs_baseline_pp": 0.20380881121416294
+    }
+  },
+  "by_country": {
+    "AUS": {
+      "country_years": 112,
+      "premium_pp": 6.432942037462676,
+      "change_vs_baseline_pp": 0.5848955946035073
+    },
+    "BEL": {
+      "country_years": 109,
+      "premium_pp": 6.0160504297848005,
+      "change_vs_baseline_pp": 0.16800398692563157
+    },
+    "CHE": {
+      "country_years": 113,
+      "premium_pp": 5.8770365404437,
+      "change_vs_baseline_pp": 0.02899009758453097
+    },
+    "DEU": {
+      "country_years": 111,
+      "premium_pp": 4.45933576007957,
+      "change_vs_baseline_pp": -1.3887106827795987
+    },
+    "DNK": {
+      "country_years": 139,
+      "premium_pp": 4.398393646736971,
+      "change_vs_baseline_pp": -1.4496527961221979
+    },
+    "ESP": {
+      "country_years": 110,
+      "premium_pp": 6.343091747715052,
+      "change_vs_baseline_pp": 0.49504530485588294
+    },
+    "FIN": {
+      "country_years": 94,
+      "premium_pp": 9.951343154504578,
+      "change_vs_baseline_pp": 4.103296711645409
+    },
+    "FRA": {
+      "country_years": 138,
+      "premium_pp": 4.454017928474998,
+      "change_vs_baseline_pp": -1.3940285143841713
+    },
+    "GBR": {
+      "country_years": 113,
+      "premium_pp": 5.6792662448301865,
+      "change_vs_baseline_pp": -0.16878019802898248
+    },
+    "ITA": {
+      "country_years": 81,
+      "premium_pp": 5.882714191155372,
+      "change_vs_baseline_pp": 0.03466774829620345
+    },
+    "JPN": {
+      "country_years": 70,
+      "premium_pp": 5.61886053598799,
+      "change_vs_baseline_pp": -0.22918590687117923
+    },
+    "NLD": {
+      "country_years": 116,
+      "premium_pp": 6.187130904314285,
+      "change_vs_baseline_pp": 0.3390844614551156
+    },
+    "NOR": {
+      "country_years": 135,
+      "premium_pp": 4.769809355107803,
+      "change_vs_baseline_pp": -1.0782370877513658
+    },
+    "PRT": {
+      "country_years": 68,
+      "premium_pp": 4.986148794225851,
+      "change_vs_baseline_pp": -0.8618976486333176
+    },
+    "SWE": {
+      "country_years": 133,
+      "premium_pp": 6.454736355387346,
+      "change_vs_baseline_pp": 0.6066899125281768
+    },
+    "USA": {
+      "country_years": 125,
+      "premium_pp": 6.945787579762419,
+      "change_vs_baseline_pp": 1.0977411369032497
+    }
+  },
+  "leave_one_out": {
+    "AUS": {
+      "country_years": 1655,
+      "premium_pp": 5.808464384493252,
+      "change_vs_baseline_pp": -0.03958205836591677
+    },
+    "BEL": {
+      "country_years": 1658,
+      "premium_pp": 5.83700154866442,
+      "change_vs_baseline_pp": -0.01104489419474941
+    },
+    "CHE": {
+      "country_years": 1654,
+      "premium_pp": 5.846065861827094,
+      "change_vs_baseline_pp": -0.0019805810320745465
+    },
+    "DEU": {
+      "country_years": 1656,
+      "premium_pp": 5.941130311088961,
+      "change_vs_baseline_pp": 0.09308386822979209
+    },
+    "DNK": {
+      "country_years": 1628,
+      "premium_pp": 5.971819009604245,
+      "change_vs_baseline_pp": 0.12377256674507642
+    },
+    "ESP": {
+      "country_years": 1657,
+      "premium_pp": 5.815182843864512,
+      "change_vs_baseline_pp": -0.032863598994657295
+    },
+    "FIN": {
+      "country_years": 1673,
+      "premium_pp": 5.617496597733844,
+      "change_vs_baseline_pp": -0.23054984512532517
+    },
+    "FRA": {
+      "country_years": 1629,
+      "premium_pp": 5.966140939473666,
+      "change_vs_baseline_pp": 0.11809449661449722
+    },
+    "GBR": {
+      "country_years": 1654,
+      "premium_pp": 5.859577375372636,
+      "change_vs_baseline_pp": 0.01153093251346693
+    },
+    "ITA": {
+      "country_years": 1686,
+      "premium_pp": 5.8463809104677145,
+      "change_vs_baseline_pp": -0.001665532391454505
+    },
+    "JPN": {
+      "country_years": 1697,
+      "premium_pp": 5.857500192700643,
+      "change_vs_baseline_pp": 0.009453749841473957
+    },
+    "NLD": {
+      "country_years": 1651,
+      "premium_pp": 5.824222216615199,
+      "change_vs_baseline_pp": -0.023824226243969626
+    },
+    "NOR": {
+      "country_years": 1632,
+      "premium_pp": 5.937238849015072,
+      "change_vs_baseline_pp": 0.08919240615590329
+    },
+    "PRT": {
+      "country_years": 1699,
+      "premium_pp": 5.882542640685576,
+      "change_vs_baseline_pp": 0.03449619782640667
+    },
+    "SWE": {
+      "country_years": 1634,
+      "premium_pp": 5.7986647057929215,
+      "change_vs_baseline_pp": -0.04938173706624749
+    },
+    "USA": {
+      "country_years": 1642,
+      "premium_pp": 5.764479060329993,
+      "change_vs_baseline_pp": -0.08356738252917584
+    }
+  },
+  "fee_stress_pp": {
+    "0.25": 5.598046442859169,
+    "0.50": 5.348046442859169,
+    "1.00": 4.848046442859169
+  },
+  "fee_break_even_pp": 5.848046442859169,
+  "positive_in_all_aggregate_checks": true
+}

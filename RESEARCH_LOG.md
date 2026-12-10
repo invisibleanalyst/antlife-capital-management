@@ -49,3 +49,5 @@ Phase 02 / task 02.01. Verified the authors' Dataverse archive, checked Stata in
 Phase 02 / task 02.02. Froze the six Table II mean cells, sample counts, source hashes, computation method and verdict rules for REP-001. No replication was run. Next: 02.03.
 
 Phase 02 / task 02.03. Reproduced all six registered Table II means and both counts. Fixed a single-precision arithmetic issue without changing the registered method. Full and second-panel arithmetic premiums were positive. Next: 02.04 robustness.
+
+Phase 02 / task 02.04. Registered and ran REP-001 sensitivity checks. The historical premium remained positive across all registered aggregate variants. Preserved country results and recorded limits. Baseline and repeated-run output checks passed. Next: 02.05.

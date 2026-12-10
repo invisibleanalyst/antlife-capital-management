@@ -22,7 +22,7 @@ RETURNS = ["eq_tr", "bill_rate", "bond_tr", "housing_tr"]
 METRICS = ["equity_pct", "bills_pct", "premium_pp"]
 
 
-def run(path):
+def load_real_returns(path):
     if pd.__version__ != "2.2.3":
         raise ValueError("Use the registered pandas version 2.2.3")
     raw = path.read_bytes()
@@ -52,6 +52,11 @@ def run(path):
     for column in RETURNS:
         if not real[column].dropna().map(isfinite).all():
             raise ValueError(f"Nonfinite real return in {column}")
+    return data.iso, years, real
+
+
+def run(path):
+    _, years, real = load_real_returns(path)
     eligible = real.notna().all(axis=1)
     selections = {"full": (eligible, 1767, ("6.88", "1.03", "5.85")),
                   "1950_onward": (eligible & years.ge(1950), 1022, ("8.30", "0.88", "7.42"))}
